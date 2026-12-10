@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>MoveEcho 测试版隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --porcelain: #fff;
+      --ice-pale: #ebf6fb;
+      --ice-ink: #075173;
+      --ink: #162230;
+      --slate: #435466;
+      --hairline: #d8e4ed;
+      background: #f5f9fc;
+      color: var(--ink);
+      font-family: "Avenir Next", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 82% 0%, #d8eefb, transparent 34rem),
+        linear-gradient(160deg, #f9fbfd, #edf4fa 36rem, #f8fafc);
+      padding: clamp(1rem, 5vw, 3.5rem) clamp(0.875rem, 4vw, 2rem) 4rem;
+    }
+
+    .page {
+      max-width: 50rem;
+      margin-inline: auto;
+    }
+
+    header {
+      display: grid;
+      gap: clamp(1.3rem, 4vw, 2.5rem);
+      margin-block-end: clamp(1rem, 4vw, 2.25rem);
+    }
+
+    .languages {
+      justify-self: end;
+      display: flex;
+      gap: 0.25rem;
+      padding: 0.25rem;
+      border: 1px solid var(--hairline);
+      border-radius: 2rem;
+      background: var(--porcelain);
+    }
+
+    button {
+      min-block-size: 44px;
+      padding: 0.4rem clamp(0.7rem, 3vw, 1.1rem);
+      border: 1px solid transparent;
+      border-radius: 2rem;
+      background: transparent;
+      color: var(--slate);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover { background: var(--ice-pale); }
+
+    button[aria-pressed="true"] {
+      border-color: #72abc8;
+      background: var(--ice-pale);
+      color: var(--ice-ink);
+      font-weight: 700;
+    }
+
+    :where(button, a):focus-visible {
+      outline: 2px solid var(--ice-ink);
+      outline-offset: 3px;
+    }
+
+    h1 {
+      margin: 0;
+      border-inline-start: 4px solid #52a9d5;
+      padding-inline-start: clamp(0.8rem, 3vw, 1.35rem);
+      font-family: "Iowan Old Style", "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+      font-size: clamp(1.9rem, 5.7vw, 3.65rem);
+      font-weight: 650;
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    h1 > span { display: block; }
+    .title-phrase { display: inline-block; max-inline-size: 100%; }
+
+    article {
+      border: 1px solid var(--hairline);
+      border-radius: 1.15rem;
+      padding: clamp(1rem, 4.8vw, 2.9rem);
+      background: var(--porcelain);
+      box-shadow: 0 1rem 2.5rem #385a7910;
+      color: var(--slate);
+      font-size: clamp(1rem, 1.5vw, 1.105rem);
+      line-height: 1.78;
+    }
+
+    article + article:not([hidden]) { margin-block-start: 1rem; }
+    article[hidden] + article { margin-block-start: 0; }
+    article p { margin: 0; }
+    article p + p { margin-block-start: 1.25em; }
+
+    .contact {
+      margin-block-start: 1.55em;
+      border: 1px solid var(--hairline);
+      border-radius: 0.85rem;
+      padding: clamp(0.8rem, 3vw, 1.25rem);
+      background: linear-gradient(140deg, var(--ice-pale), #f7fbfd);
+    }
+
+    a {
+      color: var(--ice-ink);
+      font-weight: 650;
+      text-decoration-thickness: 0.09em;
+      text-underline-offset: 0.18em;
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 34rem) {
+      .languages { justify-self: start; }
+    }
+
+    @media (forced-colors: active) {
+      button[aria-pressed="true"] { border-color: ButtonText; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div id="languages" class="languages" role="group" aria-label="语言" hidden>
+        <button type="button" lang="zh-Hans" aria-pressed="true" aria-controls="policy-zh">简体中文</button>
+        <button type="button" lang="en" aria-pressed="false" aria-controls="policy-en">English</button>
+      </div>
+      <h1 id="policy-title">
+        <span id="title-zh" lang="zh-Hans">MoveEcho <span class="title-phrase">测试版隐私政策</span></span>
+        <span id="title-en" lang="en">MoveEcho Beta Privacy Policy</span>
+      </h1>
+    </header>
+    <main>
+      <article id="policy-zh" lang="zh-Hans" aria-labelledby="title-zh">
+        <p>在 Apple Watch 开始感应训练时，MoveEcho 用手腕的加速度、旋转和姿态估计次数。你在手表上同意参加计数测试后，每场感应训练会自动保存这些动作样本、计数结果、提示时机和软件事件。使用个人示范时，报告还包含该场用到的动作模板。App 无需注册，不录音或录像。</p>
+        <p>训练结束后，手表会把摘要和可用的诊断同步到配对 iPhone。每台设备的诊断缓存通常保留最近 7 天内最多 20 份，总计最多 256 MiB。容量不足或训练中断时，报告可能不完整。普通训练历史与诊断缓存分别保存。</p>
+        <p>Apple 健康由你在系统中授权。开始手表训练需要允许写入体能训练。按授权情况，系统可记录训练、心率和能量。动作诊断附件不含心率、录音或录像。</p>
+        <p>训练摘要和动作诊断默认保存在手表及其配对 iPhone 上。你可以在 iPhone 上选择一场训练，把该场摘要与手腕动作数据放进一个反馈包，通过系统邮件或系统分享发送。你也可以只发训练摘要，或复制文字摘要。邮件由你确认发送，分享去向也由你选择。反馈可能包含你填写的说明和次数、训练及设备版本信息。邮件还会包含发件地址。开发者仅用收到的材料调查你报告的问题、改进相关功能和回归验证。</p>
+        <p>如果你曾在 iPhone 主动选择反馈文件夹，旧版手表已标记的问题摘要也会写入该目录。文件是否继续同步取决于你选的文件服务。</p>
+        <p>手表的「设置 → 测试与诊断」可撤回测试同意、删除本机诊断。iPhone 的单场训练详情可查看或删除本机诊断。两端的副本分别管理。Apple 健康中的记录由你在「健康」中管理。停止测试可在 TestFlight 中操作。</p>
+        <p class="contact">如需查询或删除已发给开发者的报告，请回复原反馈邮件，或联系 <a href="mailto:fengqve@agent.qq.com">fengqve@agent.qq.com</a> 并提供邮件主题里的反馈编号或反馈包文件名。设备上的七天期限不适用于已寄出的邮件或你自行导出的文件。开发者在排查和验证该问题所需的期间保留工作副本。通过 TestFlight 另行提交的反馈、崩溃和使用资料由 Apple 按 TestFlight 的说明处理。</p>
+      </article>
+      <article id="policy-en" lang="en" aria-labelledby="title-en">
+        <p>When you start a sensed workout on Apple Watch, MoveEcho uses wrist acceleration, rotation and orientation to estimate repetitions. After you agree to join the counting test on Watch, each sensed workout saves motion samples, counts, cue timing and software events. If you use a personal demonstration, the diagnostic also contains the movement template used in that workout. No account is required. The app does not record sound or video.</p>
+        <p>After a workout, Watch syncs the summary and available diagnostic to your paired iPhone. Each device normally keeps up to 20 diagnostic files from the last seven days, within a total of 256 MiB. Storage pressure or an interruption can leave a partial file. Workout history is stored separately.</p>
+        <p>You control Apple Health permissions in the system. Starting a Watch workout requires permission to write workouts. Depending on your choices, Health can record the workout, heart rate and energy. A motion diagnostic does not contain heart rate, audio recordings or video.</p>
+        <p>Workout summaries and motion diagnostics stay on your Watch and paired iPhone by default. On iPhone, you can select a workout and send a single feedback bundle with its summary and wrist motion data through Mail or the system share sheet. You can also send only the workout summary or copy it as text. You confirm sending in Mail or choose where to share. Feedback may include the note and count you enter, workout information and device software versions. An email also includes the sender's address. The developer uses what you send to investigate the reported issue, improve the related feature and verify the fix.</p>
+        <p>If you previously selected a feedback folder on iPhone, summaries of issues you marked in earlier Watch versions are also written there. Your chosen file provider controls whether that folder syncs elsewhere.</p>
+        <p>On Watch, open Settings → Diagnostics &amp; checks to withdraw test consent or delete a local diagnostic. On iPhone, open the workout details to view or delete its local diagnostic. Copies on the two devices are managed separately. Use Health to manage records saved in Apple Health. You can stop testing in TestFlight.</p>
+        <p class="contact">To ask about or request deletion of a report sent to the developer, reply to your feedback email or contact <a href="mailto:fengqve@agent.qq.com">fengqve@agent.qq.com</a> with the feedback ID from the subject or the feedback bundle filename. The seven-day device window does not apply to sent email or files you exported yourself. The developer retains working copies for the time needed to investigate and verify the reported issue. Feedback, crashes and usage information submitted through TestFlight are handled by Apple as described in TestFlight.</p>
+      </article>
+    </main>
+  </div>
+  <script>
+    const picker = document.getElementById("languages");
+    const buttons = [...picker.querySelectorAll("button")];
+    const title = document.getElementById("policy-title");
+    const titles = [...title.children];
+    const policies = [...document.querySelectorAll("main article")];
+
+    function showLanguage(language) {
+      document.documentElement.lang = language;
+      picker.setAttribute("aria-label", language === "zh-Hans" ? "语言" : "Language");
+      for (const button of buttons) {
+        button.setAttribute("aria-pressed", String(button.lang === language));
+      }
+      for (const element of [...titles, ...policies]) {
+        element.hidden = element.lang !== language;
+      }
+      document.title = titles.find(heading => heading.lang === language).textContent;
+    }
+
+    for (const button of buttons) {
+      button.addEventListener("click", () => showLanguage(button.lang));
+    }
+    const preferred = (navigator.languages || [navigator.language]).find(language => /^(zh|en)(-|$)/i.test(language));
+    showLanguage(/^zh/i.test(preferred || "") ? "zh-Hans" : "en");
+    picker.hidden = false;
+  </script>
+</body>
+</html>
